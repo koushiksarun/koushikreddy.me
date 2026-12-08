@@ -11,18 +11,18 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 const libraryPanels = {
   summary: {
     kicker: "Summary",
-    title: "AI engineer building LLM, RAG, and computer vision systems.",
-    lead: "A compact profile of the resume focus: LLM-powered apps, retrieval systems, computer vision, and scalable AI software.",
+    title: "Python Test Engineer focused on automation and production quality.",
+    lead: "Nearly two years of experience in automated testing, Python and Bash scripting, CI/CD, log analysis, and distributed-system debugging.",
     body: [
-      "AI Engineer with experience developing LLM-powered applications, Retrieval-Augmented Generation systems, and computer vision solutions.",
-      "Graduated with an M.S. in Information Science from the University of North Texas with a 4.0 GPA."
+      "Python Test Engineer experienced in pytest automation, API testing, production issue triage, root cause analysis, and Git-based code review.",
+      "Raised unit test coverage to approximately 80%, ran suites in Jenkins CI/CD, and helped reduce production defects by roughly 25%."
     ],
     cards: [
-      { label: "CORE SIGNAL", title: "LLM Applications", text: "Gemini API, LangChain, prompt engineering, conversational memory, and AI automation." },
-      { label: "RETRIEVAL", title: "RAG Systems", text: "Embeddings, vector databases, semantic search, and retrieval-based knowledge workflows." },
-      { label: "VISION", title: "Computer Vision", text: "Deep learning, object detection, tracking, and multimodal traffic event understanding." }
+      { label: "AUTOMATION", title: "pytest + Python", text: "Unit, integration, API, regression, test maintenance, and Python automation scripts." },
+      { label: "QUALITY", title: "Log Analysis", text: "Production debugging across service logs, network logs, SSH, and event history." },
+      { label: "DELIVERY", title: "Jenkins CI/CD", text: "Test execution in Jenkins and GitHub Actions with Docker and infrastructure automation." }
     ],
-    tags: ["4.0 GPA", "LLMs", "RAG", "Computer Vision", "Python"]
+    tags: ["4.0 GPA", "Python", "pytest", "Jenkins", "Test Automation"]
   },
   education: {
     kicker: "Education",
@@ -41,8 +41,8 @@ const libraryPanels = {
   },
   coursework: {
     kicker: "Coursework",
-    title: "Graduate work focused on AI, retrieval, data, and cloud systems.",
-    lead: "The coursework map connects model-building with retrieval, databases, analytics, and cloud foundations.",
+    title: "Graduate work focused on information systems and applied technology.",
+    lead: "Academic study supports software quality, data systems, analytics, and cloud foundations.",
     body: [
       "Coursework includes Machine Learning, Data Analytics, Information Retrieval, Database Systems, and Cloud Computing.",
       "The focus has been balancing analytical depth with practical AI engineering and deployable systems."
@@ -56,81 +56,79 @@ const libraryPanels = {
   },
   skills: {
     kicker: "Skills",
-    title: "Built across AI systems, data, backend, and cloud tooling.",
-    lead: "The stack is shaped around building AI features end to end: data, model logic, retrieval, backend APIs, and deployment wiring.",
+    title: "Built across test automation, backend systems, and CI/CD.",
+    lead: "The stack covers automated testing, scripting, debugging, APIs, databases, containers, and delivery workflows.",
     body: [
-      "Languages include Python, C++, SQL, JavaScript, Java, and TypeScript.",
-      "AI stack includes PyTorch, TensorFlow, Scikit-Learn, Generative AI, LLMs, RAG, Deep Learning, Computer Vision, NLP, LangChain, LangGraph, AI Agents, Prompt Engineering, Embeddings, Vector Databases, Semantic Search, and Fine-Tuning.",
-      "Systems stack includes PySpark, ETL pipelines, Pandas, NumPy, BigQuery, AWS, Azure AI, Docker, Git, GitHub, CI/CD, FastAPI, React.js, REST APIs, MySQL, PostgreSQL, and Supabase."
+      "Programming: Python, Bash/Shell scripting, SQL, JavaScript, and TypeScript.",
+      "Testing: pytest, unit, integration, API, regression, test case development, test execution, maintenance, and automation scripts.",
+      "Delivery and systems: Git, GitHub, Jenkins, GitHub Actions, Docker, AWS, Terraform, Linux, SSH, FastAPI, Flask, REST, GraphQL, MQTT, PostgreSQL, MySQL, InfluxDB, Jira, and Agile/Scrum."
     ],
     cards: [
-      { label: "AI / ML", title: "PyTorch + TensorFlow", text: "Deep learning, generative AI, NLP, computer vision, and model optimization." },
-      { label: "AI SYSTEMS", title: "LangChain + RAG", text: "Agents, semantic search, embeddings, vector databases, and prompt engineering." },
-      { label: "BACKEND", title: "FastAPI + Cloud", text: "REST APIs, data pipelines, Docker, CI/CD, AWS, Azure AI, and database-backed apps." }
+      { label: "TESTING", title: "pytest + API Testing", text: "Unit, integration, REST/GraphQL API, and regression test automation." },
+      { label: "DEBUGGING", title: "Logs + Root Cause", text: "Service and network log analysis, SSH access, defect triage, and bug reporting." },
+      { label: "DELIVERY", title: "Jenkins + AWS", text: "CI/CD pipelines, Docker services, Terraform infrastructure, and Linux environments." }
     ],
-    tags: ["Python", "PyTorch", "FastAPI", "LangChain", "RAG", "Docker"]
+    tags: ["Python", "pytest", "Jenkins", "Docker", "AWS", "SQL"]
   },
   experience: {
     kicker: "Experience",
-    title: "Internship work across LLMs, RAG, automation, and generative AI.",
-    lead: "The work experience is anchored in building practical AI workflows, retrieval systems, automation tools, and optimized model-facing features.",
+    title: "Test engineering across distributed production systems.",
+    lead: "Experience in automated daily checks, production triage, API testing, CI/CD, Docker, AWS, and Terraform.",
     body: [
-      "Hirello AI, AI Intern, Apr 2026 to May 2026: developed Gemini API applications, RAG systems, semantic search pipelines, prompt optimization, and conversational memory.",
-      "Sithafal Technologies, Generative AI Intern, Dec 2023 to May 2024: built generative AI solutions, automation tools, data preprocessing workflows, feature engineering, testing, and optimization."
+      "GreyOrange, Python Test Engineer, May 2026 to Present: analyze service and network logs for a 385-robot warehouse platform, triage 40-50 production issues weekly, and verify PostgreSQL data after fixes.",
+      "Sithafal Technologies, Python Test Engineer, May 2023 to July 2024: increased pytest coverage to approximately 80%, maintained Jenkins test jobs, and tested REST and GraphQL APIs."
     ],
     cards: [
-      { label: "HIRELLO AI", title: "LLM + RAG Workflows", text: "Developed Gemini API applications, retrieval pipelines, semantic search, and memory systems." },
-      { label: "SITHAFAL", title: "Generative AI", text: "Built AI solutions and automation workflows for business use cases." },
-      { label: "ROLE PATTERN", title: "AI Systems Builder", text: "Comfortable moving between models, retrieval, backend services, and user-facing behavior." }
+      { label: "GREYORANGE", title: "Production Quality", text: "Python/Bash checks, InfluxQL tracing, SSH log pulls, MQTT recovery SOPs, and PostgreSQL verification." },
+      { label: "SITHAFAL", title: "pytest + Jenkins", text: "Raised coverage to around 80%, maintained Jenkins jobs, and tested 15+ REST and GraphQL APIs." },
+      { label: "ROLE PATTERN", title: "Test Systems Builder", text: "Comfortable across test code, production logs, APIs, databases, CI/CD, and infrastructure." }
     ],
-    tags: ["Hirello AI", "Sithafal Technologies", "Gemini API", "RAG"]
+    tags: ["GreyOrange", "Sithafal", "pytest", "Jenkins", "PostgreSQL"]
   },
   projects: {
     kicker: "Projects",
-    title: "Selected work in chatbots, research automation, and computer vision.",
-    lead: "The project shelf mirrors the resume: AI chatbot, LLM research assistant, and multimodal traffic event understanding.",
+    title: "Selected work in test automation and agentic research.",
+    lead: "Projects demonstrate pytest automation, CI/CD, Docker, AWS deployment, vector search, and model-service integration.",
     body: [
-      "SLIME - AI Chatbot Platform: built a production-ready AI chatbot using Gemini API, LangChain, FastAPI, and React for context-aware responses.",
-      "LLM-Powered Research Assistant: developed RAG pipelines using LangChain, FAISS, PyTorch, vector databases, and embedding-based retrieval.",
-      "Multi-Modal Traffic Event Understanding System: built a deep learning system combining visual and structured traffic data for object detection, tracking, and event classification."
+      "SLIME - Full-Stack Chatbot Platform: added pytest coverage and request tracing for FastAPI, then configured GitHub Actions for build, test, and AWS deployment.",
+      "Agentic Research Assistant: built a Python service supporting OpenAI or Anthropic models with LangGraph, LangChain, and FAISS for document search and summarization."
     ],
     cards: [
-      { label: "CHATBOT", title: "SLIME - AI Chatbot Platform", text: "Gemini API, LangChain, FastAPI, React, semantic search, embeddings, and RAG." },
-      { label: "RESEARCH AI", title: "LLM-Powered Research Assistant", text: "RAG pipelines with vector databases and automated summarization." },
-      { label: "COMPUTER VISION", title: "Multi-Modal Traffic Event Understanding System", text: "PyTorch, OpenCV, TensorFlow, object detection, tracking, and event classification." }
+      { label: "CHATBOT", title: "SLIME - Full-Stack Platform", text: "pytest, FastAPI tracing, GitHub Actions, Docker, AWS, and embedding-based retrieval." },
+      { label: "RESEARCH AI", title: "Agentic Research Assistant", text: "Python service with interchangeable OpenAI/Anthropic models, LangGraph, LangChain, and FAISS." }
     ],
-    tags: ["SLIME", "Research Assistant", "Computer Vision", "FastAPI", "PyTorch"]
+    tags: ["SLIME", "pytest", "GitHub Actions", "Docker", "LangChain", "FAISS"]
   },
   certifications: {
     kicker: "Certifications",
-    title: "Credential proof for data, ML, and Azure AI.",
-    lead: "The resume lists certificates across analytics, machine learning, and AI fundamentals.",
+    title: "Credential proof across testing, Python, and AWS.",
+    lead: "The resume includes ISTQB testing certification, Python training, and AWS Associate certification.",
     body: [
-      "Google Data Analytics Professional Certificate - Coursera.",
-      "IBM Machine Learning Professional Certificate - Coursera.",
-      "Microsoft Certified: Azure AI Fundamentals (AI-900)."
+      "ISTQB Certified Tester Foundation Level (CTFL).",
+      "Python Programming - Coursera.",
+      "AWS Certified Developer - Associate."
     ],
     cards: [
-      { label: "GOOGLE", title: "Data Analytics Professional Certificate", text: "Coursera credential supporting analytics, data handling, and reporting foundations." },
-      { label: "IBM", title: "Machine Learning Professional Certificate", text: "Coursera credential supporting machine learning workflows and model-building fundamentals." },
-      { label: "MICROSOFT", title: "Azure AI Fundamentals (AI-900)", text: "Microsoft certification focused on Azure AI concepts and applied AI fundamentals." }
+      { label: "ISTQB", title: "Certified Tester Foundation Level", text: "Foundation-level software testing certification." },
+      { label: "COURsera", title: "Python Programming", text: "Python development and programming fundamentals." },
+      { label: "AWS", title: "Certified Developer - Associate", text: "AWS application development and cloud fundamentals." }
     ],
-    tags: ["Google Data Analytics", "IBM Machine Learning", "Azure AI-900"]
+    tags: ["ISTQB CTFL", "Python", "AWS Developer Associate"]
   },
   contact: {
     kicker: "Contact",
-    title: "Open to AI, data, and software opportunities.",
-    lead: "Best fit: internships and roles involving applied machine learning, AI features, automation, data systems, or full-stack product engineering.",
+    title: "Open to Python test and quality engineering opportunities.",
+    lead: "Best fit: Python Test Engineer, SDET, QA Automation, API Testing, CI/CD, and production quality roles.",
     body: [
-      "Available for internships and AI/ML engineering opportunities involving machine learning, intelligent products, automation, and analytics.",
+      "Available for test automation and quality engineering opportunities involving pytest, Python scripting, API testing, CI/CD, and distributed production systems.",
       "Email: koushikchess12@gmail.com. Phone: +1 (940) 287-4359. GitHub: koushiksarun. LinkedIn: koushik-sarun-reddy-741b86309."
     ],
     cards: [
-      { label: "EMAIL", title: "koushikchess12@gmail.com", text: "Fastest channel for internship, project, and AI/ML engineering opportunities." },
-      { label: "PHONE", title: "+1 (940) 287-4359", text: "Available for recruiting conversations and role-fit discussions." },
-      { label: "PROFILES", title: "GitHub + LinkedIn", text: "GitHub: koushiksarun. LinkedIn: koushik-sarun-reddy-741b86309." }
+      { label: "EMAIL", title: "koushikchess12@gmail.com", text: "Best channel for test engineering, automation, and quality roles." },
+      { label: "PHONE", title: "+1 (940) 287-4359", text: "Available for recruiting conversations and technical discussions." },
+      { label: "LOCATION", title: "Chicago, IL", text: "Open to remote test engineering opportunities." }
     ],
-    tags: ["Dallas, TX", "GitHub", "LinkedIn", "Resume Ready"]
+    tags: ["Chicago, IL", "Python Testing", "pytest", "Jenkins", "GitHub"]
   }
 };
 
@@ -141,7 +139,7 @@ const panelContexts = {
       title: "LLM, RAG, and computer vision systems",
       text: "The through-line is building useful AI systems: LLM-powered apps, retrieval pipelines, semantic search, and computer vision workflows.",
       cards: [
-        { label: "PROFILE", title: "AI Engineer", text: "LLM, RAG, and computer vision work paired with practical backend delivery." },
+        { label: "PROFILE", title: "Python Test Engineer", text: "Automation, pytest, production debugging, APIs, and CI/CD delivery." },
         { label: "SIGNAL", title: "4.0 Graduate Track", text: "M.S. Information Science at UNT, graduated May 2026." },
         { label: "DIRECTION", title: "AI Systems", text: "Focused on intelligent software that automates concrete workflows." }
       ],
@@ -152,7 +150,7 @@ const panelContexts = {
       text: "I like connecting model behavior, embeddings, vector search, APIs, and the user-facing layer so the final result feels usable.",
       cards: [
         { label: "TOOLS", title: "Python + FastAPI", text: "Core stack for AI services, automation, and backend workflows." },
-        { label: "AI", title: "Gemini + LangChain", text: "Prompt/API workflows, agents, semantic search, and RAG." },
+        { label: "TESTING", title: "pytest + APIs", text: "Unit, integration, REST/GraphQL, and regression test workflows." },
         { label: "PRODUCT", title: "React", text: "Frontend surfaces for making AI tools accessible." }
       ],
     },
@@ -215,55 +213,55 @@ const panelContexts = {
     {
       eyebrow: "INTEGRATION LAYER",
       title: "LLM workflows and automation",
-      text: "Hands-on exposure includes Gemini-powered features, LangChain, LangGraph, agents, embeddings, vector databases, semantic search, Docker, GitHub, and CI/CD workflows.",
+      text: "Hands-on exposure includes pytest, Python/Bash automation, REST/GraphQL APIs, Docker, Jenkins, GitHub Actions, AWS, Terraform, and Linux.",
       cards: [
-        { label: "LLM", title: "Gemini API", text: "Prompt/API workflows and intelligent feature integration." },
-        { label: "RAG", title: "Embeddings + Vector DBs", text: "Retrieval pipelines for knowledge extraction and answer relevance." },
-        { label: "AUTOMATION", title: "Docker + CI/CD", text: "Delivery workflows for repeatable AI software deployment." }
+        { label: "TESTING", title: "pytest + APIs", text: "Unit, integration, REST/GraphQL, and regression test workflows." },
+        { label: "DEBUGGING", title: "Logs + Root Cause", text: "Service/network log analysis, SSH, defect triage, and bug reporting." },
+        { label: "AUTOMATION", title: "Docker + CI/CD", text: "Jenkins, GitHub Actions, AWS, Terraform, and repeatable delivery." }
       ],
     },
   ],
   experience: [
     {
       eyebrow: "CURRENT ROLE",
-      title: "Hirello AI - AI Intern",
-      text: "Developed Gemini API applications, RAG systems, semantic search pipelines, prompt optimization, and conversational memory.",
+      title: "GreyOrange - Python Test Engineer",
+      text: "Automated daily platform checks, analyzed service/network logs, and triaged production issues for a distributed 385-robot warehouse platform.",
       cards: [
-        { label: "LLM", title: "Gemini Workflows", text: "Built LLM-powered automation workflows with Python." },
-        { label: "RAG", title: "Semantic Search", text: "Created embeddings and vector database pipelines for retrieval." },
-        { label: "QUALITY", title: "Prompt Optimization", text: "Improved response relevance with prompt and memory systems." }
+        { label: "AUTOMATION", title: "Python + Bash Checks", text: "Turned a 15-minute manual check into a roughly one-minute automated run." },
+        { label: "TRIAGE", title: "Log Analysis", text: "Separated network failures from application bugs using service logs and SSH." },
+        { label: "QUALITY", title: "PostgreSQL + InfluxQL", text: "Verified task/inventory data and traced rack, tote, and robot events." }
       ],
     },
     {
       eyebrow: "FOUNDATION ROLE",
-      title: "Sithafal Technologies - Generative AI Intern",
-      text: "Developed generative AI solutions, automation tools, data preprocessing, feature engineering, testing, debugging, and optimization.",
+      title: "Sithafal Technologies - Python Test Engineer",
+      text: "Built pytest unit and integration coverage, maintained Jenkins test jobs, tested APIs, and ran services in Docker on AWS.",
       cards: [
-        { label: "AUTOMATION", title: "Intelligent Workflows", text: "Created tooling to reduce repetitive manual tasks." },
-        { label: "DATA", title: "Preprocessing", text: "Worked on preprocessing, feature engineering, and model-ready data." },
-        { label: "CRAFT", title: "Testing + Optimization", text: "Strengthened debugging and optimization for ML applications." }
+        { label: "AUTOMATION", title: "pytest Coverage", text: "Raised unit test coverage to around 80% and cut production bugs by roughly 25%." },
+        { label: "APIS", title: "REST + GraphQL", text: "Built and tested 15+ APIs across Python and Node.js client applications." },
+        { label: "DELIVERY", title: "Jenkins + Docker", text: "Maintained CI test jobs and ran services in Docker on AWS." }
       ],
     },
   ],
   projects: [
     {
-      eyebrow: "CHATBOT PLATFORM",
-      title: "SLIME - AI Chatbot Platform",
-      text: "Built a production-ready AI chatbot with context-aware responses.",
+      eyebrow: "CHATBOT QUALITY",
+      title: "SLIME - Full-Stack Chatbot Platform",
+      text: "Added pytest coverage and request tracing to FastAPI, then set up CI/CD deployment to AWS.",
       cards: [
-        { label: "STACK", title: "Python + FastAPI", text: "Backend services supporting real-time AI inference." },
-        { label: "AI", title: "Gemini + LangChain", text: "Context-aware responses with semantic search and RAG." },
-        { label: "FRONTEND", title: "React", text: "Frontend integration for chatbot workflows." }
+        { label: "TESTING", title: "pytest + FastAPI", text: "Regression coverage and request tracing for easier issue detection." },
+        { label: "CI/CD", title: "GitHub Actions", text: "Build, test, and AWS deployment only after passing checks." },
+        { label: "RUNTIME", title: "Docker", text: "Dockerized frontend and backend services." }
       ],
     },
     {
       eyebrow: "RESEARCH AI",
-      title: "LLM-Powered Research Assistant",
-      text: "Developed AI-powered research workflows using LLMs and retrieval-based search techniques.",
+      title: "Agentic Research Assistant",
+      text: "Built a Python service supporting interchangeable OpenAI or Anthropic models with FAISS vector search.",
       cards: [
-        { label: "STACK", title: "LangChain + FAISS", text: "RAG pipelines with vector databases and embedding retrieval." },
-        { label: "MODEL", title: "PyTorch", text: "Foundation model workflows for knowledge extraction." },
-        { label: "OUTPUT", title: "Summarization", text: "Automated synthesis to reduce manual research review." }
+        { label: "STACK", title: "LangGraph + LangChain", text: "Agentic orchestration and model-service integration." },
+        { label: "SEARCH", title: "FAISS", text: "Vector search for document retrieval." },
+        { label: "OUTPUT", title: "Summarization", text: "Automated extraction and summarization workflows." }
       ],
     },
   ],
@@ -273,9 +271,9 @@ const panelContexts = {
       title: "Data, ML, and Azure AI credentials",
       text: "The resume-backed certification shelf highlights credentials across data analytics, machine learning, and AI fundamentals.",
       cards: [
-        { label: "GOOGLE", title: "Data Analytics Professional Certificate", text: "Coursera credential for analytics and data foundations." },
-        { label: "IBM", title: "Machine Learning Professional Certificate", text: "Coursera credential for machine learning practice." },
-        { label: "MICROSOFT", title: "Azure AI Fundamentals", text: "AI-900 certification for Azure AI concepts." }
+        { label: "ISTQB", title: "Certified Tester Foundation Level", text: "Foundation-level software testing certification." },
+        { label: "COURsera", title: "Python Programming", text: "Python development and programming fundamentals." },
+        { label: "AWS", title: "Certified Developer - Associate", text: "AWS application development and cloud fundamentals." }
       ],
     },
     {
@@ -297,7 +295,7 @@ const panelContexts = {
       cards: [
         { label: "EMAIL", title: "koushikchess12@gmail.com", text: "Best direct channel for roles, interviews, and project conversations." },
         { label: "PHONE", title: "+1 (940) 287-4359", text: "Available for recruiting and role-fit discussions." },
-        { label: "LOCATION", title: "Dallas, TX", text: "Open to opportunities around AI, data, and software engineering." }
+        { label: "LOCATION", title: "Chicago, IL", text: "Open to remote test engineering opportunities." }
       ],
     },
     {
@@ -413,18 +411,18 @@ if (soundToggle) {
 const sectionPanels = {
   summary: {
     kicker: "Summary",
-    title: "AI engineer building LLM, RAG, and computer vision systems.",
+    title: "Python Test Engineer focused on automation and production quality.",
     lead: "Summary",
     body: [
-      "AI Engineer with experience developing LLM-powered applications, Retrieval-Augmented Generation systems, and computer vision solutions.",
-      "I build scalable AI software with Python, PyTorch, TensorFlow, FastAPI, and modern retrieval workflows to automate real-world tasks."
+      "Python Test Engineer with nearly two years of experience writing automated tests, Python and Bash scripts, and fixes for production systems.",
+      "Raised pytest coverage to approximately 80%, ran suites in Jenkins CI/CD, and helped reduce production defects by roughly 25%."
     ],
     cards: [
-      { label: "FOCUS", title: "LLM Applications", text: "Gemini API, LangChain, prompt engineering, conversational memory, and AI automation." },
-      { label: "RETRIEVAL", title: "RAG Systems", text: "Embeddings, vector databases, semantic search, and retrieval-based knowledge workflows." },
-      { label: "VISION", title: "Computer Vision", text: "Deep learning, object detection, tracking, and multimodal traffic event understanding." }
+      { label: "FOCUS", title: "pytest + Python", text: "Unit, integration, API, regression, test maintenance, and automation scripts." },
+      { label: "DEBUGGING", title: "Production Triage", text: "Service and network log analysis, SSH debugging, root cause analysis, and bug reporting." },
+      { label: "DELIVERY", title: "Jenkins CI/CD", text: "CI/CD test execution with Docker, AWS, Terraform, Git, and Linux." }
     ],
-    tags: ["LLMs", "RAG", "Computer Vision", "Python"]
+    tags: ["Python", "pytest", "Jenkins", "Test Automation"]
   },
   education: {
     kicker: "Education",
@@ -460,60 +458,58 @@ const sectionPanels = {
     title: "Technical Skills",
     lead: "Skills",
     body: [
-      "Languages: Python, C++, SQL, JavaScript, Java, and TypeScript.",
-      "AI stack: PyTorch, TensorFlow, Scikit-Learn, Generative AI, LLMs, RAG, Deep Learning, Computer Vision, NLP, LangChain, LangGraph, AI Agents, Prompt Engineering, Embeddings, Vector Databases, Semantic Search, and Fine-Tuning.",
-      "Systems stack: PySpark, ETL pipelines, Pandas, NumPy, BigQuery, AWS, Azure AI, Docker, Git, GitHub, CI/CD, FastAPI, React.js, REST APIs, MySQL, PostgreSQL, and Supabase."
+      "Programming: Python, Bash/Shell scripting, SQL, JavaScript, and TypeScript.",
+      "Testing: pytest, unit, integration, API, regression, test case development, test execution, test maintenance, and automation scripts.",
+      "Systems and delivery: Git, GitHub, Jenkins, GitHub Actions, Docker, AWS, Terraform, Linux, SSH, FastAPI, Flask, REST APIs, GraphQL, MQTT, PostgreSQL, MySQL, InfluxDB, Jira, and Agile/Scrum."
     ],
     cards: [
-      { label: "AI / ML", title: "PyTorch + TensorFlow", text: "Deep learning, generative AI, NLP, computer vision, and model optimization." },
-      { label: "AI SYSTEMS", title: "LangChain + RAG", text: "Agents, semantic search, embeddings, vector databases, and prompt engineering." },
-      { label: "BACKEND", title: "FastAPI + Cloud", text: "REST APIs, data pipelines, Docker, CI/CD, AWS, Azure AI, and database-backed apps." }
+      { label: "TESTING", title: "pytest + API Testing", text: "Unit, integration, REST/GraphQL API, and regression test automation." },
+      { label: "DEBUGGING", title: "Logs + Root Cause", text: "Production log analysis, SSH access, defect triage, and bug reporting." },
+      { label: "DELIVERY", title: "Jenkins + AWS", text: "CI/CD pipelines, Docker services, Terraform, Linux, and AWS infrastructure." }
     ],
-    tags: ["Python", "PyTorch", "FastAPI", "LangChain", "RAG", "Docker"]
+    tags: ["Python", "pytest", "Jenkins", "Docker", "AWS", "SQL"]
   },
   experience: {
     kicker: "Experience",
     title: "Professional Experience",
     lead: "Experience",
     body: [
-      "Hirello AI, AI Intern, Apr 2026 to May 2026.",
-      "Sithafal Technologies, Generative AI Intern, Dec 2023 to May 2024."
+      "GreyOrange, Python Test Engineer, May 2026 to Present.",
+      "Sithafal Technologies, Python Test Engineer, May 2023 to July 2024."
     ],
     cards: [
-      { label: "HIRELLO AI", title: "LLM + RAG Workflows", text: "Developed Gemini API applications, RAG systems, semantic search pipelines, prompt optimization, and conversational memory." },
-      { label: "SITHAFAL", title: "Generative AI Intern", text: "Built generative AI solutions, automation tools, data preprocessing workflows, feature engineering, testing, and optimization." }
+      { label: "GREYORANGE", title: "Production Quality", text: "Python/Bash checks, InfluxQL tracing, SSH log analysis, MQTT recovery, and PostgreSQL verification." },
+      { label: "SITHAFAL", title: "pytest + Jenkins", text: "Raised coverage to around 80%, maintained Jenkins jobs, and tested 15+ REST and GraphQL APIs." }
     ],
-    tags: ["Hirello AI", "Sithafal Technologies", "Gemini API", "RAG"]
+    tags: ["GreyOrange", "Sithafal", "pytest", "Jenkins", "PostgreSQL"]
   },
   projects: {
     kicker: "Projects",
     title: "Selected Projects",
-    lead: "Resume projects spanning AI chatbots, research automation, and multimodal computer vision.",
+    lead: "Resume projects spanning test automation, CI/CD, and agentic research.",
     body: [
-      "SLIME is an AI chatbot platform built with Python, Gemini API, LangChain, React, and FastAPI for context-aware responses.",
-      "The LLM-Powered Research Assistant uses LangChain, FAISS, PyTorch, vector databases, and embedding-based retrieval to automate knowledge extraction and summarization.",
-      "The Multi-Modal Traffic Event Understanding System combines visual and structured traffic data for object detection, tracking, and event classification."
+      "SLIME is a full-stack chatbot platform where I added pytest coverage and request tracing for FastAPI, plus GitHub Actions deployment to AWS.",
+      "The Agentic Research Assistant uses Python, LangGraph, LangChain, and FAISS with interchangeable OpenAI or Anthropic models."
     ],
     cards: [
-      { label: "CHATBOT", title: "SLIME - AI Chatbot Platform", text: "Production-ready chatbot using Gemini API, LangChain, FastAPI, React, semantic search, embeddings, and RAG.", link: "https://github.com/koushiksarun", linkText: "Open GitHub" },
-      { label: "RESEARCH AI", title: "LLM-Powered Research Assistant", text: "RAG pipelines with LangChain, FAISS, PyTorch, vector databases, and automated summarization.", link: "https://github.com/koushiksarun", linkText: "Open GitHub" },
-      { label: "COMPUTER VISION", title: "Multi-Modal Traffic Event Understanding System", text: "PyTorch, OpenCV, and TensorFlow system for object detection, tracking, and traffic event classification.", image: "assets/traffic-violation.svg", link: "https://github.com/koushiksarun", linkText: "Open GitHub" }
+      { label: "CHATBOT", title: "SLIME - Full-Stack Platform", text: "pytest, FastAPI tracing, GitHub Actions, Docker, AWS, and embedding-based retrieval.", link: "https://github.com/koushiksarun", linkText: "Open GitHub" },
+      { label: "RESEARCH AI", title: "Agentic Research Assistant", text: "Python service with interchangeable OpenAI/Anthropic models, LangGraph, LangChain, and FAISS.", link: "https://github.com/koushiksarun", linkText: "Open GitHub" }
     ],
-    tags: ["SLIME", "Research Assistant", "Computer Vision", "FastAPI", "PyTorch"]
+    tags: ["SLIME", "pytest", "GitHub Actions", "Docker", "LangChain", "FAISS"]
   },
   certifications: {
     kicker: "Certifications",
     title: "Certifications",
     lead: "Credential proof from the latest resume.",
     body: [
-      "Google Data Analytics Professional Certificate - Coursera.",
-      "IBM Machine Learning Professional Certificate - Coursera.",
-      "Microsoft Certified: Azure AI Fundamentals (AI-900)."
+      "ISTQB Certified Tester Foundation Level (CTFL).",
+      "Python Programming - Coursera.",
+      "AWS Certified Developer - Associate."
     ],
     cards: [
-      { label: "GOOGLE", title: "Data Analytics Professional Certificate", text: "Coursera credential supporting analytics and data foundations." },
-      { label: "IBM", title: "Machine Learning Professional Certificate", text: "Coursera credential supporting machine learning workflows." },
-      { label: "MICROSOFT", title: "Azure AI Fundamentals (AI-900)", text: "Microsoft certification for Azure AI concepts and applied AI fundamentals." }
+      { label: "ISTQB", title: "Certified Tester Foundation Level", text: "Foundation-level software testing certification." },
+      { label: "COURsera", title: "Python Programming", text: "Python development and programming fundamentals." },
+      { label: "AWS", title: "Certified Developer - Associate", text: "AWS application development and cloud fundamentals." }
     ],
     tags: ["Google", "IBM", "Microsoft AI-900", "Coursera"]
   }
@@ -579,48 +575,44 @@ let assistantThinking = false;
 
 const assistantSuggestions = [
   "What roles is Koushik a fit for?",
-  "Tell me about the AI chatbot project.",
-  "What is his RAG experience?",
-  "What is his tech stack?",
+  "Tell me about his GreyOrange experience.",
+  "What testing experience does he have?",
+  "What is his test automation stack?",
   "How can I contact him?"
 ];
 
 const assistantKnowledge = [
   {
-    keywords: ["chatbot", "slime", "zip", "project", "architecture", "app"],
-    answer: "SLIME AI is the full-stack chatbot project behind this widget. The production app uses Next.js 15, React, TypeScript, Tailwind, and Zustand on the frontend; FastAPI and Python 3.12 on the backend; LangChain for orchestration; LlamaIndex for RAG; PostgreSQL for users/chats/documents/feedback; Redis for caching and rate limits; and ChromaDB or Pinecone for vector search."
+    keywords: ["chatbot", "slime", "project", "architecture", "app", "pytest"],
+    answer: "SLIME is Koushik's full-stack chatbot project. On the quality side, it includes pytest tests for the FastAPI API, request tracing for easier regression detection, Dockerization of the frontend and backend, GitHub Actions build/test/deploy workflows, and AWS deployment."
   },
   {
-    keywords: ["rag", "retrieval", "embedding", "vector", "document", "citation", "llamaindex"],
-    answer: "Koushik's RAG work includes document upload, text extraction, chunking, embeddings, vector storage, semantic retrieval, and citation-backed responses. In the chatbot architecture, PDF/DOCX/TXT files are chunked, embedded, stored in ChromaDB or Pinecone, retrieved by similarity, and injected into the LLM prompt as grounded context."
+    keywords: ["greyorange", "robot", "production", "warehouse", "log", "mqtt", "influx"],
+    answer: "At GreyOrange, Koushik analyzes service and network logs for a distributed warehouse platform running 385 robots. He triages 40-50 production issues weekly, traces rack, tote, and robot events with InfluxQL, verifies inventory data in PostgreSQL, and uses MQTT to document conveyor recovery procedures."
   },
   {
-    keywords: ["memory", "conversation", "context", "history"],
-    answer: "The chatbot design includes short-term conversation memory from recent messages and long-term summaries for longer chats. It can also keep user profile facts, so responses can stay contextual instead of treating every message as isolated."
+    keywords: ["api", "rest", "graphql", "integration", "test"],
+    answer: "Koushik has tested 15+ REST and GraphQL APIs in Python and Node.js. His testing experience includes unit, integration, API, and regression testing, test maintenance, defect reproduction, bug reporting, and keeping Jenkins suites up to date."
   },
   {
-    keywords: ["agent", "tools", "tool", "calculator", "weather", "search"],
-    answer: "The chatbot supports agent-style behavior through LangChain ReAct tools. Planned tools include web search, calculator, and weather, with the backend deciding when tool use is useful rather than always calling a tool."
+    keywords: ["rag", "retrieval", "embedding", "vector", "langchain", "faiss"],
+    answer: "Koushik built an Agentic Research Assistant using Python, LangGraph, LangChain, and FAISS. The service supports interchangeable OpenAI or Anthropic models and automates document summarization and extraction."
   },
   {
-    keywords: ["security", "auth", "jwt", "rate", "prompt injection", "guardrail", "safe"],
-    answer: "The chatbot architecture includes JWT authentication, bcrypt password hashing, Redis-backed rate limiting, file upload validation, role-based access control, CORS allowlists, and prompt-injection pattern checks before LLM calls."
-  },
-  {
-    keywords: ["rlhf", "feedback", "fine", "training", "human"],
-    answer: "The project includes a human-in-the-loop RLHF pipeline: users rate answers, admins review feedback, approved examples are exported as training data, and fine-tuning/evaluation scripts support model improvement. The model does not retrain itself automatically."
+    keywords: ["sithafal", "jenkins", "coverage", "fastapi", "docker", "terraform"],
+    answer: "At Sithafal Technologies, Koushik wrote pytest unit and integration tests for FastAPI services, increased coverage to around 80%, maintained Jenkins test jobs, tested REST and GraphQL APIs, and used Docker, AWS, and Terraform to run and configure environments."
   },
   {
     keywords: ["skill", "stack", "technology", "tech", "language", "tools"],
-    answer: "Koushik's core stack includes Python, C++, SQL, JavaScript, Java, TypeScript, PyTorch, TensorFlow, Scikit-Learn, FastAPI, React.js, Next.js, LangChain, LangGraph, LlamaIndex, PostgreSQL, Supabase, Redis, Docker, AWS, Azure AI, GitHub Actions, and CI/CD workflows."
+    answer: "Koushik's stack includes Python, Bash, SQL, pytest, unit/integration/API/regression testing, Git/GitHub, Jenkins, GitHub Actions, Docker, AWS EC2/S3/Lambda, Terraform, Linux, SSH, FastAPI, Flask, REST, GraphQL, MQTT, PostgreSQL, MySQL, InfluxDB, Jira, and Agile/Scrum."
   },
   {
     keywords: ["role", "fit", "job", "intern", "position", "hire"],
-    answer: "Best-fit roles include AI Engineer, Machine Learning Engineer, Generative AI Engineer, RAG Engineer, AI Backend Engineer, Computer Vision Engineer, and AI/ML internship roles. His portfolio is strongest where LLMs, retrieval, backend APIs, automation, and product delivery meet."
+    answer: "Best-fit roles include Python Test Engineer, SDET, QA Automation Engineer, API Test Engineer, CI/CD Test Engineer, and Software Quality Engineer."
   },
   {
     keywords: ["experience", "hirello", "sithafal", "internship", "work"],
-    answer: "Koushik worked as an AI Intern at Hirello AI from Apr 2026 to May 2026, building Gemini API applications, RAG systems, semantic search, prompt optimization, and conversational memory. He also worked as a Generative AI Intern at Sithafal Technologies from Dec 2023 to May 2024, building AI solutions, automation tools, preprocessing workflows, feature engineering, testing, and optimization."
+    answer: "Koushik is a Python Test Engineer at GreyOrange since May 2026, working on automated checks, service/network logs, production issue triage, MQTT, and PostgreSQL. From May 2023 to July 2024, he worked as a Python Test Engineer at Sithafal Technologies on pytest, Jenkins, APIs, Docker, AWS, and Terraform."
   },
   {
     keywords: ["education", "university", "unt", "degree", "gpa", "graduate"],
@@ -628,7 +620,7 @@ const assistantKnowledge = [
   },
   {
     keywords: ["project", "projects", "research", "traffic", "computer vision", "cv"],
-    answer: "His featured projects include SLIME, an AI chatbot platform; an LLM-powered research assistant using LangChain, FAISS, PyTorch, vector databases, and summarization; and a multi-modal traffic event understanding system using PyTorch, OpenCV, and TensorFlow for object detection, tracking, and event classification."
+    answer: "His featured projects include SLIME, a full-stack chatbot platform with pytest, request tracing, GitHub Actions, Docker, and AWS, and an Agentic Research Assistant built with Python, LangGraph, LangChain, and FAISS."
   },
   {
     keywords: ["contact", "email", "phone", "linkedin", "github", "reach"],
@@ -717,7 +709,7 @@ const getAssistantAnswer = (question) => {
     return bestMatch.answer;
   }
 
-  return "I can help with Koushik's resume, AI chatbot project, RAG work, skills, experience, projects, or contact details. Try asking: \"What is inside the chatbot project?\" or \"What roles is Koushik a fit for?\"";
+  return "I can help with Koushik's resume, pytest and API testing, Jenkins CI/CD, Python scripting, production debugging, projects, experience, or contact details.";
 };
 
 const askAssistant = (question) => {
@@ -762,7 +754,7 @@ if (chatAssistant && chatLauncher && chatPanel && chatMessages && chatSuggestion
     chatSuggestions.appendChild(button);
   });
 
-  appendChatMessage("assistant", "Hi, I am SLIME AI. Ask me about Koushik's resume, projects, RAG work, or the full-stack chatbot architecture.");
+  appendChatMessage("assistant", "Hi, I am SLIME AI. Ask me about Koushik's resume, test automation, Jenkins, Python, or production debugging experience.");
 
   chatLauncher.addEventListener("click", () => {
     setChatOpen(chatPanel.hidden);
